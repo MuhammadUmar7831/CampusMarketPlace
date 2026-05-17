@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "855345430372",
+    "firebase_url": "https://miniolx-cc6c1-default-rtdb.firebaseio.com",
+    "project_id": "miniolx-cc6c1",
+    "storage_bucket": "miniolx-cc6c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855345430372:android:2b66e70c07ded6b9500471",
+        "android_client_info": {
+          "package_name": "com.example.campusmarketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoe7WMK3oplRwWF8GzXAbMg_fbfrmQTxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855345430372:android:7e09e436ad5db0f6500471",
+        "android_client_info": {
+          "package_name": "com.example.miniolx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoe7WMK3oplRwWF8GzXAbMg_fbfrmQTxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
